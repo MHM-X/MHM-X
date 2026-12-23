@@ -1,8 +1,12 @@
 Mahmoud Mallouh
 ---
-Cloud & DevOps Engineer | Building & Automating Infrastructure
+Computer Engineering Student | Data Privacy & Protection Analyst
 
-I'm a Computer Engineering student focused on Cloud Engineering and DevOps. I build production-style infrastructure projects to understand how real-world systems are designed, deployed, automated, and maintained. My hands-on work spans AWS, Linux, networking, Terraform, Ansible, Packer, Docker, Kubernetes, CI/CD, and cloud observability. Everything in my portfolio is self-taught and project-driven, built through experimentation, problem-solving, and continuous learning alongside AI tools like Claude and ChatGPT. I focus on understanding the reasoning behind every architectural decision rather than simply following instructions or making things work.
+I'm a third-year Computer Engineering student with a diverse technical background spanning software development, networking, cybersecurity, and cloud engineering.
+
+Throughout my university journey, I've built a logistics startup through a six-month business accelerator, developed hands-on infrastructure projects, and completed professional training in networking and cybersecurity, including CCNA and CompTIA Security+, along with earning the AWS Certified Solutions Architect – Associate certification.
+
+I'm now focusing my career on Data Privacy & Protection, developing practical knowledge of privacy regulations, compliance frameworks, privacy assessments, and data protection controls, particularly within the UAE regulatory landscape.
 
 ##  Technical Projects
 
