@@ -59,6 +59,22 @@ Designed and deployed an end-to-end, production-style three-tier AWS infrastruct
       <a href="https://github.com/MHM-X/3-tier-aws-infrastructure">View project →</a>
     </td>
   </tr>
+
+  <tr>
+  <td align="center" width="260" colspan="3">
+    <br><br>
+    <img src="https://cdn.simpleicons.org/privacymatters/4479A1" width="85" alt="Data Privacy"/>
+    <h3>06 · Data Protection Handbook</h3>
+    <p>
+      An introductory handbook covering the foundations of data privacy,
+      personal data protection, privacy management, and the main elements
+      of the General Data Protection Regulation (GDPR).
+    </p>
+    <a href="https://github.com/MHM-X/Data-Protection-Handbook">View handbook →</a>
+    &nbsp;|&nbsp;
+    <a href="https://github.com/MHM-X/Data-Protection-Handbook/blob/main/Data-Protection-Handbook.pdf">Download PDF ↓</a>
+  </td>
+</tr>
 </table>
 
 
