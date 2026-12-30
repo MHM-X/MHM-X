@@ -63,7 +63,9 @@ Designed and deployed an end-to-end, production-style three-tier AWS infrastruct
   <tr>
   <td align="center" width="260" colspan="3">
     <br><br>
-    <img src="https://cdn.simpleicons.org/privacymatters/4479A1" width="85" alt="Data Privacy"/>
+    <img src="https://api.iconify.design/mdi/shield-lock.svg?color=%234479A1"
+     width="85"
+     alt="Data Privacy"/>
     <h3>06 · Data Protection Handbook</h3>
     <p>
       An introductory handbook covering the foundations of data privacy,
